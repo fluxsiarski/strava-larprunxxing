@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>LarpRunxxing – flex the kilometers, skip the effort</title>
+  <meta name="description" content="Make a fake running stat card and flex on the gram. No sweat, no running, all glory." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Georama:wdth,wght@62.5..150,100..900&family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <img class="brand-logo" src="assets/larprunxxing-logo.svg" alt="LarpRunxxing" />
+    <p class="tagline">Flex the kilometers. Skip the effort.</p>
+  </header>
+
+  <main class="layout">
+    <section class="controls" aria-label="Settings">
+      <h2 class="section-title">1. Your "stats"</h2>
+
+      <div class="field">
+        <label for="distance">Distance (km)</label>
+        <input id="distance" type="text" inputmode="decimal" autocomplete="off" value="12.40" placeholder="0.00" />
+      </div>
+
+      <div class="field">
+        <label for="time">Time (hh:mm:ss)</label>
+        <input id="time" type="text" inputmode="numeric" autocomplete="off" value="01:07:12" placeholder="00:00:00" />
+        <small class="hint">Just type the numbers — the colons add themselves.</small>
+      </div>
+
+      <div class="field">
+        <label for="pace">Pace (auto-calculated)</label>
+        <input id="pace" type="text" value="" placeholder="0:00 /km" readonly />
+      </div>
+
+      <h2 class="section-title">2. Draw your route</h2>
+      <p class="hint">Sketch your "run" with your finger or mouse. Wonky is fine — looks more legit.</p>
+
+      <div class="draw-wrapper">
+        <canvas id="draw-canvas" width="600" height="600" aria-label="Route drawing area"></canvas>
+      </div>
+
+      <div class="draw-buttons">
+        <button id="undo-btn" type="button" class="btn btn-ghost">Undo</button>
+        <button id="clear-btn" type="button" class="btn btn-ghost">Clear</button>
+      </div>
+
+      <h2 class="section-title">3. Download</h2>
+      <button id="export-btn" type="button" class="btn btn-primary">Download transparent PNG</button>
+      <p class="hint">Transparent background — drop it over your photo in IG Stories, Canva or Photos.</p>
+    </section>
+
+    <section class="preview-pane" aria-label="Preview">
+      <h2 class="section-title">Preview</h2>
+      <p class="hint">This is how the overlay will sit on your photo.</p>
+
+      <div class="preview-frame">
+        <div id="card" class="card">
+          <div class="card-stats">
+            <div class="stat">
+              <span class="stat-label">Distance</span>
+              <span class="stat-value" id="p-distance">4.67 km</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Pace</span>
+              <span class="stat-value" id="p-pace">5:05 /km</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Time</span>
+              <span class="stat-value" id="p-time">23m 46s</span>
+            </div>
+          </div>
+
+          <div class="card-route">
+            <canvas id="route-preview" width="600" height="300" aria-hidden="true"></canvas>
+          </div>
+
+          <div class="card-footer">
+            <img class="strava-logo" src="assets/strava-logo.svg" alt="STRAVA" />
+          </div>
+        </div>
+      </div>
+      <p class="preview-note">Dark background is just for preview. The downloaded PNG is fully transparent.</p>
+    </section>
+  </main>
+
+  <footer class="sitefooter">
+    <p>Just a joke. Not affiliated with Strava — keep it for the memes.</p>
+    <p>created by <a href="https://www.instagram.com/fluxsiarski/">@fluxsiarski</a></p>
+  </footer>
+
+  <script src="js/draw.js"></script>
+  <script src="js/export.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

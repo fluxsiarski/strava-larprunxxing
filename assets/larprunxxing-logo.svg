@@ -1,0 +1,21 @@
+<svg width="100%" viewBox="0 0 560 168" role="img" aria-label="LarpRunxxing" xmlns="http://www.w3.org/2000/svg">
+  <!-- LARP - pelna biel, gora -->
+  <g fill="#ffffff" transform="translate(0,0) scale(0.934)">
+    <g transform="translate(0,0)"><path d="M0 0 L0 85.6 L32 85.6 L32 70 L15 70 L15 0 Z"/></g>
+    <g transform="translate(38,0)"><path d="M43.4 0 L86.8 85.6 L61 85.6 L43.4 51 L25.8 85.6 L0 85.6 Z"/></g>
+    <g transform="translate(127,0)"><path d="M0 0 L0 85.6 L17 85.6 L17 51 L30 51 L45 85.6 L61 85.6 L47 48 C53 44 58 36 58 24 C58 10 49 0 33 0 Z M17 14 L31 14 C37 14 43 19 43 27 C43 35 37 39 31 39 L17 39 Z"/></g>
+    <g transform="translate(188,0)"><path d="M0 0 L0 85.6 L17 85.6 L17 53 L31 53 C46 53 55 43 55 27 C55 11 46 0 31 0 Z M17 14 L29 14 C36 14 40 19 40 27 C40 35 36 39 29 39 L17 39 Z"/></g>
+  </g>
+
+  <!-- RUNXXING - nizej, wyszarzone i przesuniete w prawo (~polowa LARP) -->
+  <g fill="#ffffff" fill-opacity="0.45" transform="translate(112,88) scale(0.934)">
+    <g transform="translate(0,0)"><path d="M0 0 L0 85.6 L17 85.6 L17 51 L30 51 L45 85.6 L61 85.6 L47 48 C53 44 58 36 58 24 C58 10 49 0 33 0 Z M17 14 L31 14 C37 14 43 19 43 27 C43 35 37 39 31 39 L17 39 Z"/></g>
+    <g transform="translate(61,0)"><path d="M0 0 L0 54 C0 71 10 88 29 88 C48 88 58 71 58 54 L58 0 L41 0 L41 54 C41 64 36 74 29 74 C22 74 17 64 17 54 L17 0 Z"/></g>
+    <g transform="translate(120,0)"><path d="M0 0 L0 85.6 L17 85.6 L17 24 L44 85.6 L60 85.6 L60 0 L43 0 L43 61 L17 0 Z"/></g>
+    <g transform="translate(181,0)"><path d="M0 0 L22 36 L0 85.6 L18 85.6 L30 57 L42 85.6 L60 85.6 L38 36 L60 0 L42 0 L30 16 L18 0 Z"/></g>
+    <g transform="translate(247,0)"><path d="M0 0 L22 36 L0 85.6 L18 85.6 L30 57 L42 85.6 L60 85.6 L38 36 L60 0 L42 0 L30 16 L18 0 Z"/></g>
+    <g transform="translate(313,0)"><path d="M0 0 L0 85.6 L17 85.6 L17 0 Z"/></g>
+    <g transform="translate(346,0)"><path d="M0 0 L0 85.6 L17 85.6 L17 24 L44 85.6 L60 85.6 L60 0 L43 0 L43 61 L17 0 Z"/></g>
+    <g transform="translate(407,0)"><path d="M0 43 C0 19 13 0 33 0 C49 0 60 9 65 22 L50 29 C47 21 41 15 33 15 C21 15 15 28 15 43 C15 58 21 71 33 71 C43 71 49 64 51 55 L40 55 L40 43 L67 43 L67 85.6 L53 85.6 L53 77 C48 83 41 88 33 88 C13 88 0 67 0 43 Z"/></g>
+  </g>
+</svg>
